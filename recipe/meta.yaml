@@ -3,7 +3,7 @@
 
 package:
   name: r-acepack
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 653093e308f0dea5ec2719985a01aff700d5795074b3f5239b34632bf45ebadf
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
